@@ -1,0 +1,6 @@
+algo=input('Digite o que quer: ')
+print('O tipo primitivo desse valor é {}'.format(type(algo)))
+print('Só tem espaços: ',algo.isspace())
+print('É numero: ',algo.isnumeric())
+print('É em maiuscula: ',algo.isupper())
+print('É em minusculo: ',algo.islower())

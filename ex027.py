@@ -1,0 +1,5 @@
+name=str(input('Informe o seu nome completo: ')).strip()
+print('Muito prazer!')
+n=name.split()
+print('O seu primeiro nome é {}'.format(n[0]))
+print('E o seu último nome é {}'.format(n[len(n)-1]))
