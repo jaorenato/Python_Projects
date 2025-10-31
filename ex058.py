@@ -17,6 +17,8 @@ while n!=comp:
     elif n<comp:
         print('O número é maior...')
         c+=1
+        os.system("cls" if os.name == "nt" else "clear")
     else:
         print('O número é menor...')
         c+=1
+        os.system("cls" if os.name == "nt" else "clear")
